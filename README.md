@@ -52,6 +52,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [CoinGecko](https://www.coingecko.com/en/api) - Comprehensive crypto data
 - [EODHD](https://eodhd.com/) - Global financial data
 - [Financial Modeling Prep](https://site.financialmodelingprep.com/) - Financial statements API
+- [AllRatesToday](https://allratestoday.com/docs/) - Real-time FX rates for 160+ currencies with a Python SDK and free tier, history on paid plans
 - [Marketstack](https://marketstack.com/) - Real-time and historical market data
 - [Eulerpool](https://eulerpool.com/developers) - Global stocks, ETFs, fundamentals, macro and crypto data with a Python SDK
 
