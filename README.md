@@ -54,6 +54,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [Financial Modeling Prep](https://site.financialmodelingprep.com/) - Financial statements API
 - [Marketstack](https://marketstack.com/) - Real-time and historical market data
 - [Eulerpool](https://eulerpool.com/developers) - Global stocks, ETFs, fundamentals, macro and crypto data with a Python SDK
+- [Equibles](https://equibles.com/docs/api) - US and international stock prices, financial statements, earnings call transcripts, 13F and insider holdings over REST, with a free tier
 
 ---
 
