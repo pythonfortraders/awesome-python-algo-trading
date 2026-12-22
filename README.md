@@ -54,6 +54,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [Financial Modeling Prep](https://site.financialmodelingprep.com/) - Financial statements API
 - [Marketstack](https://marketstack.com/) - Real-time and historical market data
 - [Eulerpool](https://eulerpool.com/developers) - Global stocks, ETFs, fundamentals, macro and crypto data with a Python SDK
+- [PhotonData](https://github.com/photon-research/photondata) - Collect historical stock, ETF, and futures bars in local Parquet files and query them with DuckDB. Some providers require credentials.
 
 ---
 
@@ -66,6 +67,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [vectorbt](https://github.com/polakowo/vectorbt) - Fast vectorized backtesting
 - [Backtrader](https://github.com/mementum/backtrader) - Popular event-driven framework
 - [OpenBacktesting](https://github.com/lucidcog/openbacktesting) - Single-asset historical backtesting with pandas statistics, indicators, and parameter optimization
+- [PhotonTest](https://github.com/photon-research/photontest) - Run several strategies in one account with shared cash, costs, and position limits. Supports Python and RealTest-style scripts.
 - [QuantConnect Lean](https://github.com/QuantConnect/Lean) - Production-grade engine
 - [fastquant](https://github.com/enzoampil/fastquant) - Backtest strategies in one line
 - [Zipline Reloaded](https://github.com/stefan-jansen/zipline-reloaded) - Maintained fork of Quantopian's backtesting engine
