@@ -81,6 +81,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [ib_async](https://github.com/ib-api-reloaded/ib_async) - Interactive Brokers Python API; successor to ib_insync
 - [Alpaca-Py](https://github.com/alpacahq/alpaca-py) - Commission-free stock trading
 - [ccxt](https://github.com/ccxt/ccxt) - Crypto exchange market data and trading APIs
+- [bytx](https://github.com/byttrade-org/bytx) - Typed async Python SDK on top of ccxt for crypto spot and perpetuals, with paper trading
 - [Binance API Python](https://github.com/sammchardy/python-binance) - Binance exchange API
 - [IBKR Native API](https://www.interactivebrokers.com/campus/ibkr-api-page/) - Official Interactive Brokers trading and market data APIs
 - [Coinbase Advanced Trade](https://github.com/coinbase/coinbase-advanced-py) - Official Python SDK for Coinbase Advanced Trade
