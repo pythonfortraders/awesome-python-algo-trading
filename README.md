@@ -100,6 +100,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [arch](https://github.com/bashtage/arch) – volatility models
 - [Alphalens Reloaded](https://github.com/stefan-jansen/alphalens-reloaded) – factor analysis
 - [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) – portfolio optimization and risk analysis in Python
+- [AXIOM Risk Auditor](https://github.com/sumaiya-sintheaya/axiom-risk-auditor) – portfolio risk simulation, GARCH volatility modelling, and statistical backtesting of VaR forecasts
 - [mlfinlab](https://github.com/hudson-and-thames/mlfinlab)
 
 ---
