@@ -54,6 +54,7 @@ A curated guide to Python tools, market data, and trading education from [Python
 - [Financial Modeling Prep](https://site.financialmodelingprep.com/) - Financial statements API
 - [Marketstack](https://marketstack.com/) - Real-time and historical market data
 - [Eulerpool](https://eulerpool.com/developers) - Global stocks, ETFs, fundamentals, macro and crypto data with a Python SDK
+- [AI K-Stock Data](https://aikstockdata.com) - Keyless JSON/CSV API and hosted MCP server for Korean stocks (KOSPI/KOSDAQ/KONEX): T+1 closing prices, daily history, DART filing receipt times and earnings
 
 ---
 
